@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan Semanal - Jhon & Ana</title>
+<style>
+:root{
+  --bg:#0e1116;
+  --card:#151a23;
+  --text:#e6eef7;
+  --muted:#9fb3c8;
+  --accent:#6ee7b7;
+  --accent2:#93c5fd;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+.container{max-width:980px;margin:0 auto;padding:18px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 14px}
+.title{font-size:1.4rem;font-weight:700;letter-spacing:.2px}
+.sub{font-size:.92rem;color:var(--muted)}
+.switcher{display:flex;background:#0b0e13;border:1px solid #2b3442;border-radius:12px;overflow:hidden}
+.switcher button{flex:1;padding:10px 14px;background:transparent;color:var(--muted);border:0;font-weight:600}
+.switcher button.active{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#0b0e13}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 16px}
+.badge{padding:6px 10px;border-radius:999px;background:#0b0e13;border:1px solid #2b3442;color:var(--muted);font-size:.82rem}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid #2b3442;border-radius:14px;overflow:hidden;display:flex;gap:12px}
+.card img{width:40%;object-fit:cover;background:#0b0e13}
+.card .info{padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.35}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.kpill{background:#0b0e13;border:1px solid #2b3442;color:var(--muted);padding:5px 8px;border-radius:8px;font-size:.8rem}
+.day{margin:22px 0 8px;font-weight:800;letter-spacing:.5px;color:#cfe1ff}
+.footer{margin:26px 0;color:var(--muted);font-size:.86rem}
+a.btn{display:inline-block;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#0b0e13;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+.small{font-size:.82rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div>
+      <div class="title">Plan Semanal de Meal Prep</div>
+      <div class="sub">Jhon (1.850 kcal/día) • Ana (1.200 kcal/día)</div>
+    </div>
+    <a class="btn" href="#instrucciones">Guía</a>
+  </div>
+  <div class="switcher" id="switcher">
+    <button class="active" data-persona="Jhon">Jhon</button>
+    <button data-persona="Ana">Ana</button>
+  </div>
+  <div class="legend">
+    <span class="badge">⏰ 9:30</span>
+    <span class="badge">🍽️ 1:00</span>
+    <span class="badge">🌙 8:00</span>
+    <span class="badge">☕ Café sin azúcar</span>
+    <span class="badge">🧃 Sobres + 300 ml agua</span>
+  </div>
+<section id='Jhon' style='display:block'><div class='day'>Lunes — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pollo_arroz.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Martes — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pescado_blanco.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Miércoles — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_salmon.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Jueves — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pavo.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Viernes — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pollo_arroz.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Sábado — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pescado_blanco.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Domingo — Jhon</div>
+      <div class="card">
+        <img src="img/des_huevos_espinaca.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>2 huevos con espinaca + pan integral + café. Añade Flora Liv y melena de león con agua.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_salmon.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Opción ligera: ensalada de atún con papa y huevo o crema de calabaza con pescado.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_nueces.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: puñado pequeño de nueces/almendras. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    </section><section id='Ana' style='display:none'><div class='day'>Lunes — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pollo_arroz.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Martes — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pescado_blanco.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Miércoles — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_salmon.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Jueves — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pavo.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Viernes — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pollo_arroz.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Sábado — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_pescado_blanco.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_ensalada_atun.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    <div class='day'>Domingo — Ana</div>
+      <div class="card">
+        <img src="img/des_huevos_calabacin.png" alt="Desayuno">
+        <div class="info">
+          <h3>Desayuno</h3>
+          <p>1 huevo + 2 claras con calabacín + pan integral + café. Flora Liv y melena de león.</p>
+          <div class="meta">
+            <span class="kpill">Fibra soluble</span><span class="kpill">Café OK</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/alm_salmon.png" alt="Almuerzo">
+        <div class="info">
+          <h3>Almuerzo</h3>
+          <p>Base del batch del domingo (proteína + arroz/quinoa + verduras suaves).</p>
+          <div class="meta">
+            <span class="kpill">Batch Sunday</span><span class="kpill">Bajo FODMAP*</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/cen_crema_calabaza.png" alt="Cena">
+        <div class="info">
+          <h3>Cena</h3>
+          <p>Texturas suaves: crema de calabaza o pescado suave; alterna con ensalada templada.</p>
+          <div class="meta">
+            <span class="kpill">Ligero</span><span class="kpill">Fácil digestión</span>
+          </div>
+        </div>
+      </div>
+    
+      <div class="card">
+        <img src="img/snack_fruta.png" alt="Entre comidas">
+        <div class="info">
+          <h3>Entre comidas</h3>
+          <p>Si hay hambre: 1/2 banano o 1 kiwi pelado. Café sin azúcar.</p>
+          <div class="meta">
+            <span class="kpill">Opcional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  <div id="instrucciones" class="footer">
+    <h3>Guía rápida</h3>
+    <p class="small">
+      • Cocina el domingo proteínas (pollo/pavo/pescado), arroz/quinoa y verduras suaves. Refrigerar 3 días y congelar el resto.<br>
+      • Descongela en nevera la noche anterior y recalienta a 74°C. Pescado blanco: consumir en 48–72 h.<br>
+      • Ana: prioriza fibra soluble y texturas suaves; evita coles crudas/picante. ≥ 1,8 L agua/día.<br>
+      • Jhon: limita harinas refinadas y prioriza omega‑3 (salmón/trucha 2–3 veces/semana).<br>
+      • Sobres Fuxion + melena de león: con ≥ 300 ml de agua. No sustituyen comidas.
+    </p>
+    <p class="small">*Bajo FODMAP adaptado: verduras cocidas (zanahoria, calabacín, calabaza), salsas suaves.</p>
+  </div>
+</div>
+<script>
+const buttons = document.querySelectorAll('#switcher button');
+const sections = {Jhon: document.getElementById('Jhon'), Ana: document.getElementById('Ana')};
+buttons.forEach(btn=>btn.addEventListener('click', ()=>{
+  buttons.forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const who = btn.dataset.persona;
+  sections.Jhon.style.display = (who === 'Jhon') ? 'block':'none';
+  sections.Ana.style.display = (who === 'Ana') ? 'block':'none';
+}));
+</script>
+</body>
+</html>
